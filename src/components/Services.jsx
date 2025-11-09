@@ -3,16 +3,16 @@ import "../styles/Services.css";
 
 const services = [
   {
-    title: "Film Production",
-    desc: "Creative film production services from concept to final edit.",
+    title: "AI Chatbot Development",
+    desc: "Building intelligent chatbots that enhance user interaction and automate support.",
   },
   {
-    title: "Branding",
-    desc: "We craft brand identities that communicate your vision effectively.",
+    title: "Blockchain Solutions",
+    desc: "Implementing secure and transparent blockchain systems for modern businesses.",
   },
   {
-    title: "Art Curation",
-    desc: "Curating art projects with an eye for storytelling and innovation.",
+    title: "Mobile App UX Design",
+    desc: "Designing user-friendly mobile interfaces for engaging digital experiences.",
   },
 ];
 

@@ -5,11 +5,11 @@ const Hero = () => {
   return (
     <section id="hero" className="hero-section">
       <div className="hero-content">
-        <h1>Innovate. Build. Scale.</h1>
+        <h1>Think. Build. Transform.</h1>
         <p>
-          At EZ Labs, we transform ideas into digital solutions that inspire and empower.
+          At EZ Frontend, we turn ideas into digital solutions that empower and inspire.
         </p>
-        <button className="cta-btn">Get Started</button>
+        <button className="cta-btn">Let’s Build</button>
       </div>
     </section>
   );

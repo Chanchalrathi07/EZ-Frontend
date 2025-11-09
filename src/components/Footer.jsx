@@ -4,7 +4,7 @@ import "../styles/Footer.css";
 const Footer = () => {
   return (
     <footer className="footer">
-      <p>© 2025 EZ Labs | Designed with ❤️ by Team EZ</p>
+      <p>© 2025 EZ Frontend | Made with ❤️ by Team EZ.</p>
     </footer>
   );
 };

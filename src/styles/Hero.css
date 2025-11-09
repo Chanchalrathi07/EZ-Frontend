@@ -1,18 +1,19 @@
 .hero-section {
-  background: linear-gradient(135deg, #007bff, #00c9a7);
-  color: white;
+  background: linear-gradient(135deg, #0d324d, #1c92d2, #4facfe);
   text-align: center;
   padding: 100px 20px;
 }
 
 .hero-content h1 {
-  font-size: 2.5rem;
+  font-size: 2.8rem;
+  color: #ffffff;;
 }
 
 .hero-content p {
   max-width: 600px;
   margin: 15px auto;
   font-size: 1.1rem;
+  color: #cce0ff; 
 }
 
 .cta-btn {
@@ -21,13 +22,13 @@
   border: none;
   border-radius: 6px;
   background: #fff;
-  color: #007bff;
+  color: #0f2027;
   font-weight: bold;
   transition: 0.3s;
 }
 
 .cta-btn:hover {
-  background: #f0f0f0;
+  background: linear-gradient(135deg, #0d324d, #1c92d2, #4facfe);
 }
 
 @media (max-width: 768px) {

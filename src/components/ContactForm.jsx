@@ -72,7 +72,7 @@ const ContactForm = () => {
     <section id="contact" className="contact-section">
       <h2>Contact Us</h2>
       <p className="contact-subtext">
-        We'd love to hear from you! Fill out the form and our team will get back to you soon.
+        We’re excited to hear from you! Complete the form and our team will get back to you shortly.
       </p>
 
       <form className="contact-form" onSubmit={handleSubmit} noValidate>
@@ -116,7 +116,7 @@ const ContactForm = () => {
         />
 
         <button type="submit" disabled={loading}>
-          {loading ? "Sending..." : "Send Message"}
+          {loading ? "Sending..." : "Submit"}
         </button>
 
         

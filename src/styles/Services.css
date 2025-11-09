@@ -18,7 +18,7 @@
 }
 
 .service-card:hover {
-  background: #007bff;
+  background: linear-gradient(135deg, #0d324d, #1c92d2, #4facfe);
   color: #fff;
   transform: translateY(-5px);
 }

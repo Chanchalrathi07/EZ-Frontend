@@ -3,9 +3,9 @@ import React, { useState } from "react";
 import "../styles/Portfolio.css";
 
 const ALL_PROJECTS = [
-  { id: 1, title: "Short Film Project", category: "Film", img: "https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1200&q=60" },
-  { id: 2, title: "Brand Identity Campaign", category: "Branding", img: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=60" },
-  { id: 3, title: "Art Exhibition Curation", category: "Curation", img: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60" },
+  { id: 1, title: "AI Chatbot Development", category: "Artificial Intelligence", img: "https://images.unsplash.com/photo-1762330467572-5199bc772a20?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2hhdGJvdCUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" },
+  { id: 2, title: "Blockchain Payment System", category: "Blockchain", img: "https://media.istockphoto.com/id/2182857765/photo/bitcoin-payment-person-using-smart-phone-to-pay-with-crypro.webp?a=1&b=1&s=612x612&w=0&k=20&c=DTFsNOYa4BbE30LXqy3z0brwbGiL1gVB8RiBtTlreGw=" },
+  { id: 3, title: "Mobile App UX Design", category: "UI/UX", img: "https://images.unsplash.com/photo-1586717799252-bd134ad00e26?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dWklMkZ1eCUyMGRlc2lnbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" },
 ];
 
 export default function Portfolio() {

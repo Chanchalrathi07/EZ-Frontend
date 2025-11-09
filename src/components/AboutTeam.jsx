@@ -2,9 +2,9 @@ import React from "react";
 import "../styles/AboutTeam.css";
 
 const team = [
-  { name: "Sapna Kanaujia", role: "Creative Director" },
-  { name: "Rhythm Gupta", role: "Lead Developer" },
-  { name: "Gaurang Sharma", role: "UX/UI Designer" },
+  { name: "Akansha Rana", role: "Creative Director" },
+  { name: "Kalpana Jawla", role: "Lead Developer" },
+  { name: "Chanchal Rathi", role: "UX/UI Designer" },
   { name: "Prince Sharma", role: "Marketing Strategist" },
 ];
 

@@ -1,16 +1,145 @@
-# React + Vite
+# 🌐 EZ Frontend Homepage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **single-page responsive web application** built using **React.js (Vite)** for the **EZ Labs Frontend Assignment**.  
+This project recreates the homepage design from the provided Figma file and integrates a functional **Contact Form** connected to the official API endpoint.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Objective
 
-## React Compiler
+To implement the **EZ Frontend Homepage** based on the Figma design with:
+- Fully responsive layout across **mobile, tablet, mini desktop, and desktop** devices.
+- A working **contact form** integrated with the provided API endpoint.
+- Proper **frontend validation** and meaningful UI/UX interactions.
+- Clean, modular, and readable code using React functional components.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ **React.js (Vite)**
+- 🎨 **Plain CSS** for styling and responsiveness
+- 🔗 **Axios** for API communication
+- 💬 **Figma Design Reference:**  
+  [EZ Labs Assignment UI Design](https://www.figma.com/design/1EUuNvrVUVWuYkTG0OmpMj/EZ-Labs-Assignment?node-id=0-1&t=WoUIFHGYARdd1lg0-1)
+
+---
+
+## 📱 Responsiveness
+
+The application is optimized for all screen sizes:
+- **Mobile (≤480px)**
+- **Tablet (768px)**
+- **Mini Desktop (1024px)**
+- **Full Desktop (1366px and above)**
+
+It ensures:
+- No horizontal scrollbars  
+- Adaptive grid layouts  
+- Scalable typography using `clamp()`  
+- Adjusted image and card sizes  
+
+---
+
+## 💌 Contact Form Integration
+
+### **API Endpoint:**
+POST https://vernanbackend.ezlab.in/api/contact-us/
+
+
+### **Request Body:**
+
+{
+  "name": "Test User",
+  "email": "testuser@gmail.com",
+  "phone": "9876543210",
+  "message": "This is a message"
+}
+Expected Response (200):
+{
+  "id": 49,
+  "name": "Test user",
+  "email": "testuser@gmail.com",
+  "phone": "908765498",
+  "message": "This is a message",
+  "created_at": "2025-10-10T05:27:59.371578Z",
+  "updated_at": "2025-10-10T05:27:59.371598Z"
+}
+
+---
+
+## 🧩ezfrontend-homepage/
+│
+├── src/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── AboutTeam.jsx
+│   │   ├── ContactForm.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Portfolio.jsx
+│   │   └── Services.jsx
+│   │
+│   ├── styles/
+│   │   ├── About.css
+│   │   ├── AboutTeam.css
+│   │   ├── ContactForm.css
+│   │   ├── Footer.css
+│   │   ├── Hero.css
+│   │   ├── Navbar.css
+│   │   ├── Portfolio.css
+│   │   └── Services.css
+│   │
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── public/
+│   ├── Screenshots/
+│
+├── index.html
+├── package.json
+└── README.md
+
+---
+
+
+## Features
+- Validation for empty fields
+- Email format validation
+- Success message on API 200 response (“Form Submitted Successfully!”)
+- Error handling for invalid or failed requests
+- Optional loading indicator and form reset after success
+
+---
+
+## 🖼️ Project Screenshots
+
+### 💻 Desktop View
+![Desktop View](public/Screenshots/HomePage.png)
+
+### 📱 Portfolio View
+![Mobile View](public/Screenshots/Portfolio.png)
+
+### 📬 Contact Form Section
+![Contact Form](public/Screenshots/ContactForm.png)
+
+---
+
+## ✨ Credits
+
+Designed by: EZ Labs (Figma Reference)
+
+Developed by: Chanchal Rathi
+
+---
+
+## 📬 Contact
+
+If you’d like to connect or collaborate:
+
+📧 Email: chanchalrathi650@gmail.com
+
+💻 GitHub: https://github.com/Chanchalrathi07/EZ-Frontend
