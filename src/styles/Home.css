@@ -1,0 +1,52 @@
+.hero-section {
+  background: linear-gradient(120deg, #005bea, #00c6fb);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+}
+
+.hero-btn {
+  background: white;
+  color: #005bea;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #f1f1f1;
+}
+
+.about-section,
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-section h2,
+.contact-section h2 {
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+  .hero-content p {
+    font-size: 14px;
+  }
+}
